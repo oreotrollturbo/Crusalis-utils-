@@ -1,0 +1,50 @@
+/tp 31580 64 4524
+/tp 31554 64 4526
+/scoreboard objectives add myScore dummy
+/scoreboard players set @p myScore 5
+/scoreboard objectives setdisplay sidebar myScore
+/scoreboard players set @p myScore 5
+/scoreboard objectives add myScore dummy
+/scoreboard objectives setdisplay sidebar myScore
+/scoreboard players set @p myScore 5
+/r if you send me the json ill add it
+/navigateTo Warsaw town
+/r yes the json
+/r check the announcements of crusalis utils
+/r alr gl
+/navigateTo Warsaw town
+/navigateTo California
+/port warp russia_exit
+/port warp panama_pac_exit
+/port warp california_entrance
+/navigateTo California
+/port warp california_entrance
+/ac
+/port warp california_entrance
+/navigateTo California
+/navigateTo Africa
+/navigateTo California
+/port warp hawaii_entrance
+/t spawn
+/tc
+/CuAnnounce hello
+/CuAnnounce Yes
+/CuDm oreotrollturbo hi
+/gc
+/CuAnnounce hello
+/r why
+/r im good
+/CuAnnounce hello
+/t spawn
+/CuAnnounce hello
+/gc
+/tp 26704 64 5631
+/t spawn
+/tp 27872 64 6343
+/tp Captain_Grey42 oreotrollturbo
+/weather clear
+/weather sun
+/t minimap
+/t spawn
+//t spawm
+/msg Lostnation can u kill me plz

@@ -1,0 +1,131 @@
+plugins {
+	id 'fabric-loom' version '1.10.1'
+	id 'maven-publish'
+	id "com.modrinth.minotaur" version "2.+"
+	id "com.matthewprenger.cursegradle" version "1.4.0"
+}
+
+sourceCompatibility = JavaVersion.VERSION_17
+targetCompatibility = JavaVersion.VERSION_17
+
+
+archivesBaseName = project.archives_base_name + "-${minecraft_version}"
+version = project.mod_version
+group = project.maven_group
+
+repositories {
+	// Your existing repositories…
+	maven { url "https://maven.shedaniel.me/" }
+	maven { url "https://maven.terraformersmc.com/releases/" }
+	mavenCentral()
+	maven {
+		name = "JourneyMap (Public)"
+		url = "https://jm.gserv.me/repository/maven-public/"
+	}
+	maven {
+		url 'https://maven.fabricmc.net'
+	}
+
+	// Add this repository for JourneyMap API snapshots:
+	maven { url 'https://oss.sonatype.org/content/groups/public/' }
+}
+
+configurations.all {
+	// Check for snapshots more frequently than Gradle's default of 1 day. 0 = every build.
+	resolutionStrategy.cacheChangingModulesFor 0, 'seconds'
+}
+
+
+dependencies {
+	// To change the versions see the gradle.properties file
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	modImplementation "net.fabricmc.fabric-api:fabric-api-deprecated:${project.fabric_version}"
+	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+
+
+	modCompileOnlyApi group: 'info.journeymap', name: 'journeymap-api-fabric', version: "2.0.0-1.21.1-SNAPSHOT", changing: true
+
+
+	api files('libs/Xaeros_Minimap_25.2.10_Fabric_1.21.7.jar')
+
+	modApi("me.shedaniel.cloth:cloth-config-fabric:${project.cloth_config_version}") {
+		exclude(group: "net.fabricmc.fabric-api")
+	}
+
+	modApi "com.terraformersmc:modmenu:${project.mod_menu_version}"
+
+	modImplementation 'org.json:json:20231013'
+
+}
+
+processResources {
+	inputs.property "version", project.version
+
+	filesMatching("fabric.mod.json") {
+		expand "version": project.version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	// Minecraft 1.18 (1.18-pre2) upwards uses Java 17.
+	it.options.release = 17
+}
+
+java {
+	// Loom will automatically attach sourcesJar to a RemapSourcesJar task and to the "build" task
+	// if it is present.
+	// If you remove this line, sources will not be generated.
+	withSourcesJar()
+}
+
+jar {
+	from("LICENSE") {
+		rename { "${it}_${project.archivesBaseName}"}
+	}
+}
+
+
+project.ext.changelog = project.changelog
+project.ext.versionName = "[1.21.x] HitBox+ ${project.version}"
+project.ext.debug = true
+
+modrinth {
+	token = System.getenv("MODRINTH_TOKEN") // This is the default. Remember to have the MODRINTH_TOKEN environment variable set or else this will fail, or set it to whatever you want - just make sure it stays private!
+	projectId = project.archives_base_name // This can be the project ID or the slug. Either will work!
+	versionNumber = "${project.minecraft_version}-${project.version}" // You don't need to set this manually. Will fail if Modrinth has this version already
+	versionName = project.ext.versionName
+	versionType = project.release_type // This is the default -- can also be `beta` or `alpha`
+	uploadFile = remapJar // With Loom, this MUST be set to `remapJar` instead of `jar`!
+	gameVersions = ["1.21.11"] // Must be an array, even with only one version
+	loaders = ["fabric"] // Must also be an array - no need to specify this if you're using Loom or ForgeGradle
+	dependencies { // A special DSL for creating dependencies
+		// scope.type
+		// The scope can be `required`, `optional`, `incompatible`, or `embedded`
+		// The type can either be `project` or `version`
+		optional.project "modmenu"
+		required.project "cloth-config"
+	}
+	changelog = project.ext.changelog
+	debugMode = project.ext.debug
+}
+
+tasks.modrinth.dependsOn(tasks.modrinthSyncBody)
+
+// configure the maven publication
+publishing {
+	publications {
+		mavenJava(MavenPublication) {
+			from components.java
+		}
+	}
+
+	// See https://docs.gradle.org/current/userguide/publishing_maven.html for information on how to set up publishing.
+	repositories {
+		// Add repositories to publish to here.
+		// Notice: This block does NOT have the same function as the block in the top level.
+		// The repositories here will be used for publishing your artifact, not for
+		// retrieving dependencies.
+	}
+}

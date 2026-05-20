@@ -1,0 +1,263 @@
+---- Minecraft Crash Report ----
+// Uh... Did I do that?
+
+Time: 2025-07-28 02:47:48
+Description: Bootstrap
+
+java.lang.ExceptionInInitializerError
+	at knot//net.minecraft.client.render.item.model.special.BedModelRenderer$Unbaked.<init>(BedModelRenderer.java:33)
+	at knot//net.minecraft.client.render.item.model.special.SpecialModelTypes.<clinit>(SpecialModelTypes.java:89)
+	at knot//net.minecraft.client.render.item.model.SpecialItemModel$Unbaked.method_65636(SpecialItemModel.java:59)
+	at knot//com.mojang.serialization.codecs.RecordCodecBuilder.mapCodec(RecordCodecBuilder.java:76)
+	at knot//net.minecraft.client.render.item.model.SpecialItemModel$Unbaked.<clinit>(SpecialItemModel.java:58)
+	at knot//net.minecraft.client.render.item.model.ItemModelTypes.bootstrap(ItemModelTypes.java:17)
+	at knot//net.minecraft.client.ClientBootstrap.initialize(ClientBootstrap.java:23)
+	at knot//net.minecraft.client.main.Main.main(Main.java:142)
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:480)
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:74)
+	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)
+	at net.fabricmc.devlaunchinjector.Main.main(Main.java:86)
+Caused by: java.lang.RuntimeException: Mixin transformation of net.minecraft.client.render.RenderLayer$MultiPhase failed
+	at net.fabricmc.loader.impl.launch.knot.KnotClassDelegate.getPostMixinClassByteArray(KnotClassDelegate.java:427)
+	at net.fabricmc.loader.impl.launch.knot.KnotClassDelegate.tryLoadClass(KnotClassDelegate.java:323)
+	at net.fabricmc.loader.impl.launch.knot.KnotClassDelegate.loadClass(KnotClassDelegate.java:218)
+	at net.fabricmc.loader.impl.launch.knot.KnotClassLoader.loadClass(KnotClassLoader.java:119)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	at knot//net.minecraft.client.render.TexturedRenderLayers.<clinit>(TexturedRenderLayers.java:38)
+	... 12 more
+Caused by: org.spongepowered.asm.mixin.transformer.throwables.MixinTransformerError: An unexpected critical error was encountered
+	at org.spongepowered.asm.mixin.transformer.MixinProcessor.applyMixins(MixinProcessor.java:392)
+	at org.spongepowered.asm.mixin.transformer.MixinTransformer.transformClass(MixinTransformer.java:234)
+	at org.spongepowered.asm.mixin.transformer.MixinTransformer.transformClassBytes(MixinTransformer.java:202)
+	at net.fabricmc.loader.impl.launch.knot.KnotClassDelegate.getPostMixinClassByteArray(KnotClassDelegate.java:422)
+	... 17 more
+Caused by: org.spongepowered.asm.mixin.throwables.MixinApplyError: Mixin [xaerohud.mixins.json:MixinCompositeRenderType from mod xaerominimap] from phase [DEFAULT] in config [xaerohud.mixins.json] FAILED during APPLY
+	at org.spongepowered.asm.mixin.transformer.MixinProcessor.handleMixinError(MixinProcessor.java:638)
+	at org.spongepowered.asm.mixin.transformer.MixinProcessor.handleMixinApplyError(MixinProcessor.java:589)
+	at org.spongepowered.asm.mixin.transformer.MixinProcessor.applyMixins(MixinProcessor.java:379)
+	... 20 more
+Caused by: org.spongepowered.asm.mixin.transformer.throwables.InvalidMixinException: @Shadow field field_21403 was not located in the target class net.minecraft.client.render.RenderLayer$MultiPhase. Using refmap xaerominimap.refmap.json
+	at org.spongepowered.asm.mixin.transformer.MixinPreProcessorStandard.attachFields(MixinPreProcessorStandard.java:624)
+	at org.spongepowered.asm.mixin.transformer.MixinPreProcessorStandard.attach(MixinPreProcessorStandard.java:302)
+	at org.spongepowered.asm.mixin.transformer.MixinPreProcessorStandard.createContextFor(MixinPreProcessorStandard.java:277)
+	at org.spongepowered.asm.mixin.transformer.MixinInfo.createContextFor(MixinInfo.java:1292)
+	at org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.apply(MixinApplicatorStandard.java:203)
+	at org.spongepowered.asm.mixin.transformer.TargetClassContext.apply(TargetClassContext.java:437)
+	at org.spongepowered.asm.mixin.transformer.TargetClassContext.applyMixins(TargetClassContext.java:418)
+	at org.spongepowered.asm.mixin.transformer.MixinProcessor.applyMixins(MixinProcessor.java:363)
+	... 20 more
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: main
+Stacktrace:
+	at knot//net.minecraft.client.render.item.model.special.BedModelRenderer$Unbaked.<init>(BedModelRenderer.java:33)
+	at knot//net.minecraft.client.render.item.model.special.SpecialModelTypes.<clinit>(SpecialModelTypes.java:89)
+	at knot//net.minecraft.client.render.item.model.SpecialItemModel$Unbaked.method_65636(SpecialItemModel.java:59)
+	at knot//com.mojang.serialization.codecs.RecordCodecBuilder.mapCodec(RecordCodecBuilder.java:76)
+	at knot//net.minecraft.client.render.item.model.SpecialItemModel$Unbaked.<clinit>(SpecialItemModel.java:58)
+	at knot//net.minecraft.client.render.item.model.ItemModelTypes.bootstrap(ItemModelTypes.java:17)
+	at knot//net.minecraft.client.ClientBootstrap.initialize(ClientBootstrap.java:23)
+
+-- Initialization --
+Details:
+	Modules: 
+		ADVAPI32.dll:Advanced Windows 32 Base API:10.0.26100.3624 (WinBuild.160101.0800):Microsoft Corporation
+		COMCTL32.dll:User Experience Controls Library:6.10 (WinBuild.160101.0800):Microsoft Corporation
+		CRYPTBASE.dll:Base cryptographic API DLL:10.0.26100.4652 (WinBuild.160101.0800):Microsoft Corporation
+		CRYPTSP.dll:Cryptographic Service Provider API:10.0.26100.4652 (WinBuild.160101.0800):Microsoft Corporation
+		DBGHELP.DLL:Windows Image Helper:10.0.26100.4202 (WinBuild.160101.0800):Microsoft Corporation
+		DNSAPI.dll:DNS Client API DLL:10.0.26100.1591 (WinBuild.160101.0800):Microsoft Corporation
+		GDI32.dll:GDI Client DLL:10.0.26100.4484 (WinBuild.160101.0800):Microsoft Corporation
+		IMM32.DLL:Multi-User Windows IMM32 API Client DLL:10.0.26100.4484 (WinBuild.160101.0800):Microsoft Corporation
+		IPHLPAPI.DLL:IP Helper API:10.0.26100.1 (WinBuild.160101.0800):Microsoft Corporation
+		KERNEL32.DLL:Windows NT BASE API Client DLL:10.0.26100.4484 (WinBuild.160101.0800):Microsoft Corporation
+		KERNELBASE.dll:Windows NT BASE API Client DLL:10.0.26100.4484 (WinBuild.160101.0800):Microsoft Corporation
+		MpOav.dll:IOfficeAntiVirus Module:4.18.25060.7 (c882211f69a885f9c0b68229ca4e1040a44b9b85):Microsoft Corporation
+		NSI.dll:NSI User-mode interface DLL:10.0.26100.4652 (WinBuild.160101.0800):Microsoft Corporation
+		OLEAUT32.dll:OLEAUT32.DLL:10.0.26100.4484 (WinBuild.160101.0800):Microsoft Corporation
+		Ole32.dll:Microsoft OLE for Windows:10.0.26100.1 (WinBuild.160101.0800):Microsoft Corporation
+		POWRPROF.dll:Power Profile Helper DLL:10.0.26100.4202 (WinBuild.160101.0800):Microsoft Corporation
+		PSAPI.DLL:Process Status Helper:10.0.26100.1 (WinBuild.160101.0800):Microsoft Corporation
+		Pdh.dll:Windows Performance Data Helper DLL:10.0.26100.1 (WinBuild.160101.0800):Microsoft Corporation
+		RPCRT4.dll:Remote Procedure Call Runtime:10.0.26100.1 (WinBuild.160101.0800):Microsoft Corporation
+		SHCORE.dll:SHCORE:10.0.26100.1 (WinBuild.160101.0800):Microsoft Corporation
+		SHELL32.dll:Windows Shell Common Dll:10.0.26100.4202 (WinBuild.160101.0800):Microsoft Corporation
+		UMPDC.dll:User Mode Power Dependency Coordinator:10.0.26100.1301 (WinBuild.160101.0800):Microsoft Corporation
+		USER32.dll:Multi-User Windows USER API Client DLL:10.0.26100.1 (WinBuild.160101.0800):Microsoft Corporation
+		USERENV.dll:Userenv:10.0.26100.1 (WinBuild.160101.0800):Microsoft Corporation
+		VCRUNTIME140.dll:Microsoft® C Runtime Library:14.31.31103.0:Microsoft Corporation
+		VERSION.dll:Version Checking and File Installation Libraries:10.0.26100.1150 (WinBuild.160101.0800):Microsoft Corporation
+		WINHTTP.dll:Windows HTTP Services:10.0.26100.1 (WinBuild.160101.0800):Microsoft Corporation
+		WINMM.dll:MCI API DLL:10.0.26100.1 (WinBuild.160101.0800):Microsoft Corporation
+		WS2_32.dll:Windows Socket 2.0 32-Bit DLL:10.0.26100.1 (WinBuild.160101.0800):Microsoft Corporation
+		amsi.dll:Anti-Malware Scan Interface:10.0.26100.1150 (WinBuild.160101.0800):Microsoft Corporation
+		bcrypt.dll:Windows Cryptographic Primitives Library:10.0.26100.1 (WinBuild.160101.0800):Microsoft Corporation
+		bcryptPrimitives.dll:Windows Cryptographic Primitives Library:10.0.26100.4652 (WinBuild.160101.0800):Microsoft Corporation
+		clbcatq.dll:COM+ Configuration Catalog:2001.12.10941.16384 (WinBuild.160101.0800):Microsoft Corporation
+		combase.dll:Microsoft COM for Windows:10.0.26100.1 (WinBuild.160101.0800):Microsoft Corporation
+		dbgcore.DLL:Windows Core Debugging Helpers:10.0.26100.4484 (WinBuild.160101.0800):Microsoft Corporation
+		dt_socket.dll:OpenJDK Platform binary:21.0.2.0:Oracle Corporation
+		fwpuclnt.dll:FWP/IPsec User-Mode API:10.0.26100.3915 (WinBuild.160101.0800):Microsoft Corporation
+		gdi32full.dll:GDI Client DLL:10.0.26100.4652 (WinBuild.160101.0800):Microsoft Corporation
+		instrument.dll:OpenJDK Platform binary:21.0.2.0:Oracle Corporation
+		java.dll:OpenJDK Platform binary:21.0.2.0:Oracle Corporation
+		java.exe:OpenJDK Platform binary:21.0.2.0:Oracle Corporation
+		jdwp.dll:OpenJDK Platform binary:21.0.2.0:Oracle Corporation
+		jimage.dll:OpenJDK Platform binary:21.0.2.0:Oracle Corporation
+		jli.dll:OpenJDK Platform binary:21.0.2.0:Oracle Corporation
+		jna6360328950342739864.dll:JNA native library:7.0.2:Java(TM) Native Access (JNA)
+		jsvml.dll:OpenJDK Platform binary:21.0.2.0:Oracle Corporation
+		jvm.dll:OpenJDK 64-Bit server VM:21.0.2.0:Oracle Corporation
+		kernel.appcore.dll:AppModel API Host:10.0.26100.4202 (WinBuild.160101.0800):Microsoft Corporation
+		management.dll:OpenJDK Platform binary:21.0.2.0:Oracle Corporation
+		management_ext.dll:OpenJDK Platform binary:21.0.2.0:Oracle Corporation
+		msvcp140.dll:Microsoft® C Runtime Library:14.31.31103.0:Microsoft Corporation
+		msvcp_win.dll:Microsoft® C Runtime Library:10.0.26100.4652 (WinBuild.160101.0800):Microsoft Corporation
+		msvcrt.dll:Windows NT CRT DLL:7.0.26100.4652 (WinBuild.160101.0800):Microsoft Corporation
+		mswsock.dll:Microsoft Windows Sockets 2.0 Service Provider:10.0.26100.1 (WinBuild.160101.0800):Microsoft Corporation
+		napinsp.dll:E-mail Naming Shim Provider:10.0.26100.1 (WinBuild.160101.0800):Microsoft Corporation
+		net.dll:OpenJDK Platform binary:21.0.2.0:Oracle Corporation
+		nio.dll:OpenJDK Platform binary:21.0.2.0:Oracle Corporation
+		nlansp_c.dll:NLA Namespace Service Provider DLL:10.0.26100.4484 (WinBuild.160101.0800):Microsoft Corporation
+		ntdll.dll:NT Layer DLL:10.0.26100.4484 (WinBuild.160101.0800):Microsoft Corporation
+		perfos.dll:Windows System Performance Objects DLL:10.0.26100.1 (WinBuild.160101.0800):Microsoft Corporation
+		pfclient.dll:SysMain Client:10.0.26100.4202 (WinBuild.160101.0800):Microsoft Corporation
+		profapi.dll:User Profile Basic API:10.0.26100.4484 (WinBuild.160101.0800):Microsoft Corporation
+		rasadhlp.dll:Remote Access AutoDial Helper:10.0.26100.1150 (WinBuild.160101.0800):Microsoft Corporation
+		rsaenh.dll:Microsoft Enhanced Cryptographic Provider:10.0.26100.1 (WinBuild.160101.0800):Microsoft Corporation
+		sechost.dll:Host for SCM/SDDL/LSA Lookup APIs:10.0.26100.1 (WinBuild.160101.0800):Microsoft Corporation
+		shlwapi.dll:Shell Light-weight Utility Library:10.0.26100.1 (WinBuild.160101.0800):Microsoft Corporation
+		ucrtbase.dll:Microsoft® C Runtime Library:10.0.26100.4652 (WinBuild.160101.0800):Microsoft Corporation
+		vcruntime140_1.dll:Microsoft® C Runtime Library:14.31.31103.0:Microsoft Corporation
+		verify.dll:OpenJDK Platform binary:21.0.2.0:Oracle Corporation
+		win32u.dll:Win32u:10.0.26100.4652 (WinBuild.160101.0800):Microsoft Corporation
+		windows.storage.dll:Microsoft WinRT Storage API:10.0.26100.1457 (WinBuild.160101.0800):Microsoft Corporation
+		winrnr.dll:LDAP RnR Provider DLL:10.0.26100.1882 (WinBuild.160101.0800):Microsoft Corporation
+		wintypes.dll:Windows Base Types DLL:10.0.26100.1 (WinBuild.160101.0800):Microsoft Corporation
+		wshbth.dll:Windows Sockets Helper DLL:10.0.26100.4061 (WinBuild.160101.0800):Microsoft Corporation
+		zip.dll:OpenJDK Platform binary:21.0.2.0:Oracle Corporation
+Stacktrace:
+	at knot//net.minecraft.client.main.Main.main(Main.java:142)
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:480)
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:74)
+	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)
+	at net.fabricmc.devlaunchinjector.Main.main(Main.java:86)
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.7
+	Minecraft Version ID: 1.21.7
+	Operating System: Windows 11 (amd64) version 10.0
+	Java Version: 21.0.2, Oracle Corporation
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Oracle Corporation
+	Memory: 320277648 bytes (305 MiB) / 742391808 bytes (708 MiB) up to 4120903680 bytes (3930 MiB)
+	CPUs: 12
+	Processor Vendor: AuthenticAMD
+	Processor Name: AMD Ryzen 5 5600H with Radeon Graphics         
+	Identifier: AuthenticAMD Family 25 Model 80 Stepping 0
+	Microarchitecture: Zen 3
+	Frequency (GHz): 3.29
+	Number of physical packages: 1
+	Number of physical CPUs: 6
+	Number of logical CPUs: 12
+	Graphics card #0 name: NVIDIA GeForce RTX 3060 Laptop GPU
+	Graphics card #0 vendor: NVIDIA
+	Graphics card #0 VRAM (MiB): 6144.00
+	Graphics card #0 deviceId: VideoController1
+	Graphics card #0 versionInfo: 32.0.15.6119
+	Graphics card #1 name: AMD Radeon(TM) Graphics
+	Graphics card #1 vendor: Advanced Micro Devices, Inc.
+	Graphics card #1 VRAM (MiB): 512.00
+	Graphics card #1 deviceId: VideoController2
+	Graphics card #1 versionInfo: 31.0.12044.3
+	Memory slot #0 capacity (MiB): 8192.00
+	Memory slot #0 clockSpeed (GHz): 3.20
+	Memory slot #0 type: DDR4
+	Memory slot #1 capacity (MiB): 8192.00
+	Memory slot #1 clockSpeed (GHz): 3.20
+	Memory slot #1 type: DDR4
+	Virtual memory max (MiB): 31427.44
+	Virtual memory used (MiB): 26145.41
+	Swap memory total (MiB): 15713.72
+	Swap memory used (MiB): 2554.87
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 6583.45, total: 481478.00
+	Space in storage for workdir (MiB): available: 6583.45, total: 481478.00
+	JVM Flags: 0 total; 
+	Fabric Mods: 
+		authme: Auth Me 9.0.1+1.21.7
+			resourcefulconfig: Resourcefulconfig 3.6.2
+		cloth-basic-math: cloth-basic-math 0.6.1
+		cloth-config: Cloth Config v19 19.0.147
+		crusalisutils: Crusalis utils 7.0
+		fabric-api: Fabric API 0.128.1+1.21.7
+		fabric-api-base: Fabric API Base 0.4.64+9ec45cd808
+		fabric-api-lookup-api-v1: Fabric API Lookup API (v1) 1.6.100+946bf4c308
+		fabric-biome-api-v1: Fabric Biome API (v1) 16.0.11+946bf4c308
+		fabric-block-api-v1: Fabric Block API (v1) 1.1.3+946bf4c308
+		fabric-block-view-api-v2: Fabric BlockView API (v2) 1.0.31+946bf4c308
+		fabric-client-gametest-api-v1: Fabric Client Game Test API (v1) 4.2.4+946bf4c308
+		fabric-command-api-v2: Fabric Command API (v2) 2.2.53+946bf4c308
+		fabric-content-registries-v0: Fabric Content Registries (v0) 10.0.18+946bf4c308
+		fabric-convention-tags-v1: Fabric Convention Tags 2.1.39+7f945d5b08
+		fabric-convention-tags-v2: Fabric Convention Tags (v2) 2.15.4+3110759608
+		fabric-crash-report-info-v1: Fabric Crash Report Info (v1) 0.3.15+946bf4c308
+		fabric-data-attachment-api-v1: Fabric Data Attachment API (v1) 1.8.10+946bf4c308
+		fabric-data-generation-api-v1: Fabric Data Generation API (v1) 23.2.3+55e55d2908
+		fabric-dimensions-v1: Fabric Dimensions API (v1) 4.0.19+946bf4c308
+		fabric-entity-events-v1: Fabric Entity Events (v1) 2.1.1+c9e4727308
+		fabric-events-interaction-v0: Fabric Events Interaction (v0) 4.0.23+946bf4c308
+		fabric-game-rule-api-v1: Fabric Game Rule API (v1) 1.0.72+946bf4c308
+		fabric-gametest-api-v1: Fabric Game Test API (v1) 3.1.9+39ce47f508
+		fabric-item-api-v1: Fabric Item API (v1) 11.4.3+946bf4c308
+		fabric-item-group-api-v1: Fabric Item Group API (v1) 4.2.13+946bf4c308
+		fabric-key-binding-api-v1: Fabric Key Binding API (v1) 1.0.65+946bf4c308
+		fabric-lifecycle-events-v1: Fabric Lifecycle Events (v1) 2.6.3+db4dfd8508
+		fabric-loot-api-v2: Fabric Loot API (v2) 3.0.55+3f89f5a508
+		fabric-loot-api-v3: Fabric Loot API (v3) 2.0.2+946bf4c308
+		fabric-message-api-v1: Fabric Message API (v1) 6.1.1+946bf4c308
+		fabric-model-loading-api-v1: Fabric Model Loading API (v1) 5.2.5+946bf4c308
+		fabric-networking-api-v1: Fabric Networking API (v1) 5.0.1+946bf4c308
+		fabric-object-builder-api-v1: Fabric Object Builder API (v1) 21.1.7+946bf4c308
+		fabric-particles-v1: Fabric Particles (v1) 4.1.7+946bf4c308
+		fabric-recipe-api-v1: Fabric Recipe API (v1) 8.1.14+946bf4c308
+		fabric-registry-sync-v0: Fabric Registry Sync (v0) 6.1.27+946bf4c308
+		fabric-renderer-api-v1: Fabric Renderer API (v1) 7.0.2+946bf4c308
+		fabric-renderer-indigo: Fabric Renderer - Indigo 4.0.2+946bf4c308
+		fabric-rendering-fluids-v1: Fabric Rendering Fluids (v1) 3.1.30+fa6cb72b08
+		fabric-rendering-v1: Fabric Rendering (v1) 12.4.0+e8d43c7608
+		fabric-resource-conditions-api-v1: Fabric Resource Conditions API (v1) 5.0.24+946bf4c308
+		fabric-resource-loader-v0: Fabric Resource Loader (v0) 3.1.11+946bf4c308
+		fabric-screen-api-v1: Fabric Screen API (v1) 2.0.51+946bf4c308
+		fabric-screen-handler-api-v1: Fabric Screen Handler API (v1) 1.3.136+946bf4c308
+		fabric-sound-api-v1: Fabric Sound API (v1) 1.0.42+946bf4c308
+		fabric-tag-api-v1: Fabric Tag API (v1) 1.2.1+946bf4c308
+		fabric-transfer-api-v1: Fabric Transfer API (v1) 6.0.5+946bf4c308
+		fabric-transitive-access-wideners-v1: Fabric Transitive Access Wideners (v1) 6.4.1+ac3e15d108
+		fabricloader: Fabric Loader 0.16.13
+		java: OpenJDK 64-Bit Server VM 21
+		minecraft: Minecraft 1.21.7
+		mixinextras: MixinExtras 0.4.1
+		modmenu: Mod Menu 15.0.0-beta.3
+			placeholder-api: Placeholder API 2.7.0+1.21.6
+		xaerominimap: Xaero's Minimap 25.2.10
+	Launched Version: Fabric
+	Backend library: LWJGL version 3.3.3-snapshot
+	Backend API: Unknown
+	Window size: <not initialized>
+	GFLW Platform: <error>
+	Render Extensions: ERR
+	GL debug messages: <no renderer available>
+	Is Modded: Definitely; Client brand changed to 'fabric'
+	Universe: 404
+	Type: Client (map_client.txt)
+	Locale: en_US
+	System encoding: Cp1252
+	File encoding: UTF-8
+	CPU: 12x AMD Ryzen 5 5600H with Radeon Graphics 

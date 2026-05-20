@@ -1,0 +1,51 @@
+
+{
+"schemaVersion": 1,
+"id": "crusalisutils",
+"version": "${version}",
+
+"name": "Crusalis utils",
+"description": "A modified version of Hitbox+ with a lot of additions for Crusalis by oreotrollturbo.",
+"authors": [
+"oreotrollturbo"
+],
+"contributors": [
+"PingIsFun for HitboxPlus",
+"tsuki and Error 110 for their amazing help"
+
+],
+"contact": {
+"sources": "https://github.com/oreotrollturbo/Crusalis-utils-mod",
+"issues": "https://github.com/oreotrollturbo/Crusalis-utils-mod/issues"
+},
+
+"license": "MIT",
+"icon": "assets/crusalisutils/icon.png",
+
+"environment": "client",
+"entrypoints": {
+"main": [
+  "io.github.oreotrollturbo.crusalisutils.CrusalisUtils"
+],
+"modmenu": [
+  "io.github.oreotrollturbo.crusalisutils.clothconfig.ModMenuIntegration"
+],
+  "journeymap": [
+    "io.github.oreotrollturbo.crusalisutils.waypoints.waypointutils.JourneyMapPlugin"
+  ]
+},
+"mixins": [
+"crusalisutils.mixins.json"
+],
+
+  "depends": {
+    "fabric": "*",
+    "minecraft": ">=1.21"
+  },
+
+"recommends": {
+"fabricloader": ">=0.14.14",
+"cloth-config": ">=12.0",
+"modmenu": ">=7.0"
+}
+}

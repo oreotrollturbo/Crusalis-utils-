@@ -1,0 +1,168 @@
+[02:47:32] [main/INFO] (FabricLoader/GameProvider) Loading Minecraft 1.21.7 with Fabric Loader 0.16.13
+[02:47:32] [main/INFO] (FabricLoader) Loading 56 mods:
+	- authme 9.0.1+1.21.7
+	   \-- resourcefulconfig 3.6.2
+	- cloth-basic-math 0.6.1
+	- cloth-config 19.0.147
+	- crusalisutils 7.0
+	- fabric-api 0.128.1+1.21.7
+	- fabric-api-base 0.4.64+9ec45cd808
+	- fabric-api-lookup-api-v1 1.6.100+946bf4c308
+	- fabric-biome-api-v1 16.0.11+946bf4c308
+	- fabric-block-api-v1 1.1.3+946bf4c308
+	- fabric-block-view-api-v2 1.0.31+946bf4c308
+	- fabric-client-gametest-api-v1 4.2.4+946bf4c308
+	- fabric-command-api-v2 2.2.53+946bf4c308
+	- fabric-content-registries-v0 10.0.18+946bf4c308
+	- fabric-convention-tags-v1 2.1.39+7f945d5b08
+	- fabric-convention-tags-v2 2.15.4+3110759608
+	- fabric-crash-report-info-v1 0.3.15+946bf4c308
+	- fabric-data-attachment-api-v1 1.8.10+946bf4c308
+	- fabric-data-generation-api-v1 23.2.3+55e55d2908
+	- fabric-dimensions-v1 4.0.19+946bf4c308
+	- fabric-entity-events-v1 2.1.1+c9e4727308
+	- fabric-events-interaction-v0 4.0.23+946bf4c308
+	- fabric-game-rule-api-v1 1.0.72+946bf4c308
+	- fabric-gametest-api-v1 3.1.9+39ce47f508
+	- fabric-item-api-v1 11.4.3+946bf4c308
+	- fabric-item-group-api-v1 4.2.13+946bf4c308
+	- fabric-key-binding-api-v1 1.0.65+946bf4c308
+	- fabric-lifecycle-events-v1 2.6.3+db4dfd8508
+	- fabric-loot-api-v2 3.0.55+3f89f5a508
+	- fabric-loot-api-v3 2.0.2+946bf4c308
+	- fabric-message-api-v1 6.1.1+946bf4c308
+	- fabric-model-loading-api-v1 5.2.5+946bf4c308
+	- fabric-networking-api-v1 5.0.1+946bf4c308
+	- fabric-object-builder-api-v1 21.1.7+946bf4c308
+	- fabric-particles-v1 4.1.7+946bf4c308
+	- fabric-recipe-api-v1 8.1.14+946bf4c308
+	- fabric-registry-sync-v0 6.1.27+946bf4c308
+	- fabric-renderer-api-v1 7.0.2+946bf4c308
+	- fabric-renderer-indigo 4.0.2+946bf4c308
+	- fabric-rendering-fluids-v1 3.1.30+fa6cb72b08
+	- fabric-rendering-v1 12.4.0+e8d43c7608
+	- fabric-resource-conditions-api-v1 5.0.24+946bf4c308
+	- fabric-resource-loader-v0 3.1.11+946bf4c308
+	- fabric-screen-api-v1 2.0.51+946bf4c308
+	- fabric-screen-handler-api-v1 1.3.136+946bf4c308
+	- fabric-sound-api-v1 1.0.42+946bf4c308
+	- fabric-tag-api-v1 1.2.1+946bf4c308
+	- fabric-transfer-api-v1 6.0.5+946bf4c308
+	- fabric-transitive-access-wideners-v1 6.4.1+ac3e15d108
+	- fabricloader 0.16.13
+	- java 21
+	- minecraft 1.21.7
+	- mixinextras 0.4.1
+	- modmenu 15.0.0-beta.3
+	   \-- placeholder-api 2.7.0+1.21.6
+	- xaerominimap 25.2.10
+[02:47:37] [main/INFO] (FabricLoader/Mixin) SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/C:/Users/oreot/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.15.4+mixin.0.8.7/6a12aacc794f1078458433116e9ed42c1cc98096/sponge-mixin-0.15.4+mixin.0.8.7.jar Service=Knot/Fabric Env=CLIENT
+[02:47:37] [main/INFO] (FabricLoader/Mixin) Loaded Fabric development mappings for mixin remapper!
+[02:47:38] [main/INFO] (FabricLoader/Mixin) Compatibility level set to JAVA_21
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_3324 (java.lang.ClassNotFoundException: net/minecraft/class_3324)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_3324 was not found xaerohud.mixins.json:MixinPlayerList from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_3222 (java.lang.ClassNotFoundException: net/minecraft/class_3222)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_3222 was not found xaerohud.mixins.json:MixinServerPlayer from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_742 (java.lang.ClassNotFoundException: net/minecraft/class_742)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_742 was not found xaerohud.mixins.json:MixinAbstractClientPlayerEntity from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_4597$class_4598 (java.lang.ClassNotFoundException: net/minecraft/class_4597$class_4598)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_4597$class_4598 was not found xaerohud.mixins.json:MixinBufferSource from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_7594 (java.lang.ClassNotFoundException: net/minecraft/class_7594)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_7594 was not found xaerohud.mixins.json:MixinChatListener from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_2637 (java.lang.ClassNotFoundException: net/minecraft/class_2637)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_2637 was not found xaerohud.mixins.json:MixinChunkDeltaUpdateS2CPacket from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_746 (java.lang.ClassNotFoundException: net/minecraft/class_746)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_746 was not found xaerohud.mixins.json:MixinClientPlayerEntity from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_634 (java.lang.ClassNotFoundException: net/minecraft/class_634)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_634 was not found xaerohud.mixins.json:MixinClientPlayNetworkHandler from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_638 (java.lang.ClassNotFoundException: net/minecraft/class_638)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_638 was not found xaerohud.mixins.json:MixinClientWorld from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_1921$class_4688 (java.lang.ClassNotFoundException: net/minecraft/class_1921$class_4688)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_1921$class_4688 was not found xaerohud.mixins.json:MixinCompositeState from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_5676 (java.lang.ClassNotFoundException: net/minecraft/class_5676)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_5676 was not found xaerohud.mixins.json:MixinCyclingButtonWidget from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_757 (java.lang.ClassNotFoundException: net/minecraft/class_757)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_757 was not found xaerohud.mixins.json:MixinGameRenderer from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_332 (java.lang.ClassNotFoundException: net/minecraft/class_332)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_332 was not found xaerohud.mixins.json:MixinGuiGraphics from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_11228 (java.lang.ClassNotFoundException: net/minecraft/class_11228)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_11228 was not found xaerohud.mixins.json:MixinGuiRenderer from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_32$class_5143 (java.lang.ClassNotFoundException: net/minecraft/class_32$class_5143)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_32$class_5143 was not found xaerohud.mixins.json:MixinLevelStorageAccess from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_746 (java.lang.ClassNotFoundException: net/minecraft/class_746)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_746 was not found xaerohud.mixins.json:MixinLocalPlayer from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_310 (java.lang.ClassNotFoundException: net/minecraft/class_310)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_310 was not found xaerohud.mixins.json:MixinMinecraftClient from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_3879 (java.lang.ClassNotFoundException: net/minecraft/class_3879)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_3879 was not found xaerohud.mixins.json:MixinModel from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_630 (java.lang.ClassNotFoundException: net/minecraft/class_630)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_630 was not found xaerohud.mixins.json:MixinModelPart from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_2818 (java.lang.ClassNotFoundException: net/minecraft/class_2818)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_2818 was not found xaerohud.mixins.json:MixinWorldChunk from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_3324 (java.lang.ClassNotFoundException: net/minecraft/class_3324)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_3324 was not found xaerohud.fabric.mixins.json:MixinFabricPlayerList from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_1657 (java.lang.ClassNotFoundException: net/minecraft/class_1657)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_1657 was not found xaerohud.fabric.mixins.json:MixinFabricPlayerEntity from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_7594 (java.lang.ClassNotFoundException: net/minecraft/class_7594)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_7594 was not found xaerohud.fabric.mixins.json:MixinFabricChatListener from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_337 (java.lang.ClassNotFoundException: net/minecraft/class_337)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_337 was not found xaerohud.fabric.mixins.json:MixinFabricBossBarHud from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_634 (java.lang.ClassNotFoundException: net/minecraft/class_634)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_634 was not found xaerohud.fabric.mixins.json:MixinFabricClientPacketListener from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_757 (java.lang.ClassNotFoundException: net/minecraft/class_757)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_757 was not found xaerohud.fabric.mixins.json:MixinFabricGameRenderer from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_329 (java.lang.ClassNotFoundException: net/minecraft/class_329)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_329 was not found xaerohud.fabric.mixins.json:MixinOptionalInGameHud from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_761 (java.lang.ClassNotFoundException: net/minecraft/class_761)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_761 was not found xaerohud.fabric.mixins.json:MixinOptionalLevelRenderer from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_304 (java.lang.ClassNotFoundException: net/minecraft/class_304)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_304 was not found xaerohud.fabric.mixins.json:MixinFabricKeyMapping from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_310 (java.lang.ClassNotFoundException: net/minecraft/class_310)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_310 was not found xaerohud.fabric.mixins.json:MixinFabricMinecraftClient from mod xaerominimap
+[02:47:38] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_1059 (java.lang.ClassNotFoundException: net/minecraft/class_1059)
+[02:47:38] [main/WARN] (FabricLoader/Mixin) @Mixin target net.minecraft.class_1059 was not found xaerohud.fabric.mixins.json:MixinFabricSpriteAtlasTexture from mod xaerominimap
+[02:47:39] [main/WARN] (FabricLoader/Mixin) Error loading class: net/minecraft/class_1921$class_4688 (java.lang.ClassNotFoundException: net/minecraft/class_1921$class_4688)
+[02:47:39] [main/INFO] (FabricLoader/MixinExtras|Service) Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.4.1).
+[02:47:41] [Datafixer Bootstrap/INFO] (Minecraft) 269 Datafixer optimizations took 619 milliseconds
+[02:47:48] [main/ERROR] (FabricLoader/Mixin) Mixin apply for mod xaerominimap failed xaerohud.mixins.json:MixinCompositeRenderType from mod xaerominimap -> net.minecraft.client.render.RenderLayer$MultiPhase: org.spongepowered.asm.mixin.transformer.throwables.InvalidMixinException @Shadow field field_21403 was not located in the target class net.minecraft.client.render.RenderLayer$MultiPhase. Using refmap xaerominimap.refmap.json
+org.spongepowered.asm.mixin.transformer.throwables.InvalidMixinException: @Shadow field field_21403 was not located in the target class net.minecraft.client.render.RenderLayer$MultiPhase. Using refmap xaerominimap.refmap.json
+	at org.spongepowered.asm.mixin.transformer.MixinPreProcessorStandard.attachFields(MixinPreProcessorStandard.java:624) ~[sponge-mixin-0.15.4+mixin.0.8.7.jar:0.15.4+mixin.0.8.7]
+	at org.spongepowered.asm.mixin.transformer.MixinPreProcessorStandard.attach(MixinPreProcessorStandard.java:302) ~[sponge-mixin-0.15.4+mixin.0.8.7.jar:0.15.4+mixin.0.8.7]
+	at org.spongepowered.asm.mixin.transformer.MixinPreProcessorStandard.createContextFor(MixinPreProcessorStandard.java:277) ~[sponge-mixin-0.15.4+mixin.0.8.7.jar:0.15.4+mixin.0.8.7]
+	at org.spongepowered.asm.mixin.transformer.MixinInfo.createContextFor(MixinInfo.java:1292) ~[sponge-mixin-0.15.4+mixin.0.8.7.jar:0.15.4+mixin.0.8.7]
+	at org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.apply(MixinApplicatorStandard.java:203) ~[sponge-mixin-0.15.4+mixin.0.8.7.jar:0.15.4+mixin.0.8.7]
+	at org.spongepowered.asm.mixin.transformer.TargetClassContext.apply(TargetClassContext.java:437) ~[sponge-mixin-0.15.4+mixin.0.8.7.jar:0.15.4+mixin.0.8.7]
+	at org.spongepowered.asm.mixin.transformer.TargetClassContext.applyMixins(TargetClassContext.java:418) ~[sponge-mixin-0.15.4+mixin.0.8.7.jar:0.15.4+mixin.0.8.7]
+	at org.spongepowered.asm.mixin.transformer.MixinProcessor.applyMixins(MixinProcessor.java:363) ~[sponge-mixin-0.15.4+mixin.0.8.7.jar:0.15.4+mixin.0.8.7]
+	at org.spongepowered.asm.mixin.transformer.MixinTransformer.transformClass(MixinTransformer.java:234) ~[sponge-mixin-0.15.4+mixin.0.8.7.jar:0.15.4+mixin.0.8.7]
+	at org.spongepowered.asm.mixin.transformer.MixinTransformer.transformClassBytes(MixinTransformer.java:202) ~[sponge-mixin-0.15.4+mixin.0.8.7.jar:0.15.4+mixin.0.8.7]
+	at net.fabricmc.loader.impl.launch.knot.KnotClassDelegate.getPostMixinClassByteArray(KnotClassDelegate.java:422) ~[fabric-loader-0.16.13.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotClassDelegate.tryLoadClass(KnotClassDelegate.java:323) ~[fabric-loader-0.16.13.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotClassDelegate.loadClass(KnotClassDelegate.java:218) ~[fabric-loader-0.16.13.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotClassLoader.loadClass(KnotClassLoader.java:119) ~[fabric-loader-0.16.13.jar:?]
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526) ~[?:?]
+	at knot/net.minecraft.client.render.TexturedRenderLayers.<clinit>(TexturedRenderLayers.java:38) ~[minecraft-merged-8aba18eb2e-1.21.7-net.fabricmc.yarn.1_21_7.1.21.7+build.1-v2.jar:?]
+	at knot/net.minecraft.client.render.item.model.special.BedModelRenderer$Unbaked.<init>(BedModelRenderer.java:33) ~[minecraft-merged-8aba18eb2e-1.21.7-net.fabricmc.yarn.1_21_7.1.21.7+build.1-v2.jar:?]
+	at knot/net.minecraft.client.render.item.model.special.SpecialModelTypes.<clinit>(SpecialModelTypes.java:89) ~[minecraft-merged-8aba18eb2e-1.21.7-net.fabricmc.yarn.1_21_7.1.21.7+build.1-v2.jar:?]
+	at knot/net.minecraft.client.render.item.model.SpecialItemModel$Unbaked.method_65636(SpecialItemModel.java:59) ~[minecraft-merged-8aba18eb2e-1.21.7-net.fabricmc.yarn.1_21_7.1.21.7+build.1-v2.jar:?]
+	at knot/com.mojang.serialization.codecs.RecordCodecBuilder.mapCodec(RecordCodecBuilder.java:76) [datafixerupper-8.0.16.jar:?]
+	at knot/net.minecraft.client.render.item.model.SpecialItemModel$Unbaked.<clinit>(SpecialItemModel.java:58) [minecraft-merged-8aba18eb2e-1.21.7-net.fabricmc.yarn.1_21_7.1.21.7+build.1-v2.jar:?]
+	at knot/net.minecraft.client.render.item.model.ItemModelTypes.bootstrap(ItemModelTypes.java:17) [minecraft-merged-8aba18eb2e-1.21.7-net.fabricmc.yarn.1_21_7.1.21.7+build.1-v2.jar:?]
+	at knot/net.minecraft.client.ClientBootstrap.initialize(ClientBootstrap.java:23) [minecraft-merged-8aba18eb2e-1.21.7-net.fabricmc.yarn.1_21_7.1.21.7+build.1-v2.jar:?]
+	at knot/net.minecraft.client.main.Main.main(Main.java:142) [minecraft-merged-8aba18eb2e-1.21.7-net.fabricmc.yarn.1_21_7.1.21.7+build.1-v2.jar:?]
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:480) [fabric-loader-0.16.13.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:74) [fabric-loader-0.16.13.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23) [fabric-loader-0.16.13.jar:?]
+	at net.fabricmc.devlaunchinjector.Main.main(Main.java:86) [dev-launch-injector-0.2.1+build.8.jar:?]
+[02:47:48] [main/WARN] (Minecraft) Failed to get system info for Render Extensions
+java.lang.IllegalStateException: Can't getDevice() before it was initialized
+	at knot/com.mojang.blaze3d.systems.RenderSystem.getDevice(RenderSystem.java:410) ~[minecraft-merged-8aba18eb2e-1.21.7-net.fabricmc.yarn.1_21_7.1.21.7+build.1-v2.jar:?]
+	at knot/net.minecraft.client.MinecraftClient.method_68671(MinecraftClient.java:2461) ~[minecraft-merged-8aba18eb2e-1.21.7-net.fabricmc.yarn.1_21_7.1.21.7+build.1-v2.jar:?]
+	at knot/net.minecraft.util.SystemDetails.addSection(SystemDetails.java:70) [minecraft-merged-8aba18eb2e-1.21.7-net.fabricmc.yarn.1_21_7.1.21.7+build.1-v2.jar:?]
+	at knot/net.minecraft.client.MinecraftClient.addSystemDetailsToCrashReport(MinecraftClient.java:2461) [minecraft-merged-8aba18eb2e-1.21.7-net.fabricmc.yarn.1_21_7.1.21.7+build.1-v2.jar:?]
+	at knot/net.minecraft.client.MinecraftClient.addSystemDetailsToCrashReport(MinecraftClient.java:2431) [minecraft-merged-8aba18eb2e-1.21.7-net.fabricmc.yarn.1_21_7.1.21.7+build.1-v2.jar:?]
+	at knot/net.minecraft.client.main.Main.main(Main.java:222) [minecraft-merged-8aba18eb2e-1.21.7-net.fabricmc.yarn.1_21_7.1.21.7+build.1-v2.jar:?]
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:480) [fabric-loader-0.16.13.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:74) [fabric-loader-0.16.13.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23) [fabric-loader-0.16.13.jar:?]
+	at net.fabricmc.devlaunchinjector.Main.main(Main.java:86) [dev-launch-injector-0.2.1+build.8.jar:?]
